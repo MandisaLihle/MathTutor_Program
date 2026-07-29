@@ -1,5 +1,5 @@
 MANDISA SITHOLE 
-PROGRAM SCOPE: Maths Tutor Program
+PROGRAM SCOPE: Maths Tutor Program (using c++)
 PROGRAM DESCIPTION:
 The Maths Tutor Program is there to improve users arithmetic skills by providing
 user friendly and entertaining environment. It creates arithmetic problems based on the
